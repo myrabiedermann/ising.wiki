@@ -1,7 +1,7 @@
-Performs Metropolis Monte Carlo Simulations of an Ising System.
+Performs Metropolis Monte Carlo Simulations of an Ising System in 1D and 2D.
 
 Two move classes are available. 
-1. Spin-flip moves: one random spin is flipped. 
+1. Spin-flip moves: one randomly chosen spin is flipped. 
 2. Spin-exchange moves: two randomly chosen neighbouring spins exchange their position (--> to simulate binary mixtures, conserves initial particle numbers).
 
 
